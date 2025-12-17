@@ -1,0 +1,19 @@
+# Local Setup Requirements (No Cloud/GCP needed!)
+# Real-Time Customer Analytics System
+# Team: Srivanth Srinivasan, Boru Harshavardhan Reddy, Niranjan Mallikarjun Sindhur
+
+# Core Streaming
+kafka-python==2.0.2
+pyspark==3.5.0
+
+# Data Processing
+pandas==2.1.4
+pyarrow==14.0.1
+
+# Utilities
+python-dotenv==1.0.0
+colorama==0.4.6
+
+# Web Dashboard (Optional)
+flask==3.0.0
+flask-cors==4.0.0

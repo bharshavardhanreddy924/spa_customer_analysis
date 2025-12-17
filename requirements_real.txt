@@ -1,0 +1,21 @@
+# Real-Time Customer Analytics - Requirements
+# As per project presentation
+
+# Kafka
+kafka-python==2.0.2
+
+# Spark
+pyspark==3.5.0
+
+# Google Cloud
+google-cloud-bigquery==3.13.0
+google-auth==2.23.4
+
+# Data Processing
+pandas==2.1.4
+
+# Configuration
+python-dotenv==1.0.0
+
+# Logging
+colorlog==6.8.0
