@@ -371,13 +371,6 @@ Sample size: 166+ records (extensible to larger datasets)
 - Customer segmentation
 - Recommendation engine
 - Email alerts for KPI thresholds
-
-## 👥 Team Contributions
-
-**Srivanth Srinivasan** - System architecture, stream processing
-**Boru Harshavardhan Reddy** - Analytics engine, data modeling
-**Niranjan Mallikarjun Sindhur** - Dashboard development, visualization
-
 ## 📄 License
 
 This project is developed for academic purposes at RV College of Engineering.
